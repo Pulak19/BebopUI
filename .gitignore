@@ -1,0 +1,15 @@
+# Xcode user-specific files
+xcuserdata/
+*.xcuserdatad
+
+# Build files
+build/
+DerivedData/
+
+# macOS system files
+.DS_Store
+*.swp
+*~
+
+# CocoaPods (if used later)
+Pods/
